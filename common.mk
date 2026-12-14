@@ -11,9 +11,9 @@
 # and keep only repo-specific targets (lint, test, vuln, ...) in their own file.
 
 # Tool versions. Renovate bumps these (see renovate.json).
-GOLANGCI_LINT_VERSION := v2.15.0
-GOIMPORTS_VERSION := v0.53.0
-GOVULNCHECK_VERSION := v1.10.0
+GOLANGCI_LINT_VERSION := v2.16.0
+GOIMPORTS_VERSION := v0.54.0
+GOVULNCHECK_VERSION := v1.11.0
 
 # Including this file defines targets before the consumer's own, which would
 # otherwise make `setup` the default goal.
